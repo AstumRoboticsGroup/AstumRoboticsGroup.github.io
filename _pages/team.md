@@ -119,6 +119,7 @@ nav_order: 1
   <div><strong>Fatma Karagöz</strong></div>
   <div><em>Research Intern</em></div>
   <div class="team-links">
+    <a href="https://fatmakaragoz.netlify.app/" class="fa fa-home" aria-label="Homepage"></a>
     <a href="https://www.linkedin.com/in/fatmakaragozz/" class="fab fa-linkedin" aria-label="LinkedIn"></a>
   </div>
 </div>
